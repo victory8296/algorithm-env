@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 230">
+<rect width="650" height="230" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="14" fill="#273b44">
+<text x="10" y="17" text-anchor="start">Comparisons (log scale)</text>
+<path d="M75 180.0 H590" stroke="#d9e1e4"/>
+<text x="68" y="185.0" text-anchor="end">100000</text>
+<path d="M75 131.66666666666666 H590" stroke="#d9e1e4"/>
+<text x="68" y="136.66666666666666" text-anchor="end">1e+06</text>
+<path d="M75 83.33333333333333 H590" stroke="#d9e1e4"/>
+<text x="68" y="88.33333333333333" text-anchor="end">1e+07</text>
+<path d="M75 35.0 H590" stroke="#d9e1e4"/>
+<text x="68" y="40.0" text-anchor="end">1e+08</text>
+<text x="86.0" y="202" text-anchor="middle">4</text>
+<text x="250.0" y="202" text-anchor="middle">16</text>
+<text x="414.0" y="202" text-anchor="middle">64</text>
+<text x="578.0" y="202" text-anchor="middle">256</text>
+<text x="332" y="224" text-anchor="middle">Pattern length m</text>
+<polyline points="86.0,150.9010634889267 250.0,121.80401637612866 414.0,92.71452969181388 578.0,63.655330167727" fill="none" stroke="#a84a12" stroke-width="2.8"/>
+<circle cx="86.0" cy="150.9010634889267" r="4" fill="#a84a12"/>
+<circle cx="250.0" cy="121.80401637612866" r="4" fill="#a84a12"/>
+<circle cx="414.0" cy="92.71452969181388" r="4" fill="#a84a12"/>
+<circle cx="578.0" cy="63.655330167727" r="4" fill="#a84a12"/>
+<path d="M375 12 h17" stroke="#a84a12" stroke-width="3"/>
+<text x="396" y="17" text-anchor="start">Naive</text>
+<polyline points="86.0,165.45000696829084 250.0,165.44874756466913 414.0,165.44371070565805 578.0,165.42357534708586" fill="none" stroke="#007d73" stroke-width="2.8"/>
+<circle cx="86.0" cy="165.45000696829084" r="4" fill="#007d73"/>
+<circle cx="250.0" cy="165.44874756466913" r="4" fill="#007d73"/>
+<circle cx="414.0" cy="165.44371070565805" r="4" fill="#007d73"/>
+<circle cx="578.0" cy="165.42357534708586" r="4" fill="#007d73"/>
+<path d="M453 12 h17" stroke="#007d73" stroke-width="3"/>
+<text x="474" y="17" text-anchor="start">KMP</text>
+</g></svg>
