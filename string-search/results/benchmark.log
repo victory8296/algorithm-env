@@ -1,0 +1,50 @@
+verified n=  1000 m=  4 mode=absent_unforced
+verified n=  1000 m=  4 mode=middle
+verified n=  1000 m=  4 mode=end
+verified n=  1000 m=  4 mode=repeat
+verified n=  1000 m= 16 mode=absent_unforced
+verified n=  1000 m= 16 mode=middle
+verified n=  1000 m= 16 mode=end
+verified n=  1000 m= 16 mode=repeat
+verified n=  1000 m= 64 mode=absent_unforced
+verified n=  1000 m= 64 mode=middle
+verified n=  1000 m= 64 mode=end
+verified n=  1000 m= 64 mode=repeat
+verified n=  1000 m=256 mode=absent_unforced
+verified n=  1000 m=256 mode=middle
+verified n=  1000 m=256 mode=end
+verified n=  1000 m=256 mode=repeat
+verified n= 10000 m=  4 mode=absent_unforced
+verified n= 10000 m=  4 mode=middle
+verified n= 10000 m=  4 mode=end
+verified n= 10000 m=  4 mode=repeat
+verified n= 10000 m= 16 mode=absent_unforced
+verified n= 10000 m= 16 mode=middle
+verified n= 10000 m= 16 mode=end
+verified n= 10000 m= 16 mode=repeat
+verified n= 10000 m= 64 mode=absent_unforced
+verified n= 10000 m= 64 mode=middle
+verified n= 10000 m= 64 mode=end
+verified n= 10000 m= 64 mode=repeat
+verified n= 10000 m=256 mode=absent_unforced
+verified n= 10000 m=256 mode=middle
+verified n= 10000 m=256 mode=end
+verified n= 10000 m=256 mode=repeat
+verified n=100000 m=  4 mode=absent_unforced
+verified n=100000 m=  4 mode=middle
+verified n=100000 m=  4 mode=end
+verified n=100000 m=  4 mode=repeat
+verified n=100000 m= 16 mode=absent_unforced
+verified n=100000 m= 16 mode=middle
+verified n=100000 m= 16 mode=end
+verified n=100000 m= 16 mode=repeat
+verified n=100000 m= 64 mode=absent_unforced
+verified n=100000 m= 64 mode=middle
+verified n=100000 m= 64 mode=end
+verified n=100000 m= 64 mode=repeat
+verified n=100000 m=256 mode=absent_unforced
+verified n=100000 m=256 mode=middle
+verified n=100000 m=256 mode=end
+verified n=100000 m=256 mode=repeat
+192 inputs | 576 algorithm checks | 5760 timed searches
+CPython 3.12.16 | Linux 6.18.64 | x86_64

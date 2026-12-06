@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 230">
+<rect width="650" height="230" fill="white"/>
+<g font-family="Arial,sans-serif" font-size="14" fill="#273b44">
+<text x="10" y="17" text-anchor="start">Time (ms, log scale)</text>
+<path d="M75 180.0 H590" stroke="#d9e1e4"/>
+<text x="68" y="185.0" text-anchor="end">0.01</text>
+<path d="M75 143.75 H590" stroke="#d9e1e4"/>
+<text x="68" y="148.75" text-anchor="end">0.1</text>
+<path d="M75 107.5 H590" stroke="#d9e1e4"/>
+<text x="68" y="112.5" text-anchor="end">1</text>
+<path d="M75 71.25 H590" stroke="#d9e1e4"/>
+<text x="68" y="76.25" text-anchor="end">10</text>
+<path d="M75 35.0 H590" stroke="#d9e1e4"/>
+<text x="68" y="40.0" text-anchor="end">100</text>
+<text x="86.0" y="202" text-anchor="middle">1,000</text>
+<text x="332.0" y="202" text-anchor="middle">10,000</text>
+<text x="578.0" y="202" text-anchor="middle">100,000</text>
+<text x="332" y="224" text-anchor="middle">Text length n</text>
+<polyline points="86.0,142.72896602295725 332.0,104.53218442815901 578.0,67.81404894008638" fill="none" stroke="#a84a12" stroke-width="2.8"/>
+<circle cx="86.0" cy="142.72896602295725" r="4" fill="#a84a12"/>
+<circle cx="332.0" cy="104.53218442815901" r="4" fill="#a84a12"/>
+<circle cx="578.0" cy="67.81404894008638" r="4" fill="#a84a12"/>
+<path d="M375 12 h17" stroke="#a84a12" stroke-width="3"/>
+<text x="396" y="17" text-anchor="start">Naive</text>
+<polyline points="86.0,152.65515000148886 332.0,114.74750119282251 578.0,78.36789858130723" fill="none" stroke="#007d73" stroke-width="2.8"/>
+<circle cx="86.0" cy="152.65515000148886" r="4" fill="#007d73"/>
+<circle cx="332.0" cy="114.74750119282251" r="4" fill="#007d73"/>
+<circle cx="578.0" cy="78.36789858130723" r="4" fill="#007d73"/>
+<path d="M453 12 h17" stroke="#007d73" stroke-width="3"/>
+<text x="474" y="17" text-anchor="start">KMP</text>
+<polyline points="86.0,130.88858095863912 332.0,93.56023806525754 578.0,57.036952495788086" fill="none" stroke="#4d57a7" stroke-width="2.8"/>
+<circle cx="86.0" cy="130.88858095863912" r="4" fill="#4d57a7"/>
+<circle cx="332.0" cy="93.56023806525754" r="4" fill="#4d57a7"/>
+<circle cx="578.0" cy="57.036952495788086" r="4" fill="#4d57a7"/>
+<path d="M531 12 h17" stroke="#4d57a7" stroke-width="3"/>
+<text x="552" y="17" text-anchor="start">RK</text>
+</g></svg>
